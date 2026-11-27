@@ -1,0 +1,3 @@
+firmware/photoperiod_lora/secrets.h
+*.bak*
+.DS_Store
