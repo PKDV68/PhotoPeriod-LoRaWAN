@@ -6,6 +6,8 @@ Built for the Sensors and Actuators course at Hochschule Rhein-Waal (HSRW), wint
 
 **Live dashboard:** https://app.datacake.de/pd/19ff45e9-c85b-4a6a-9ac4-4a84a1148275
 
+**Presentation:** [docs/Photoperiod_LoRaWAN_presentation.pdf](docs/Photoperiod_LoRaWAN_presentation.pdf)
+
 <p align="center">
   <img src="docs/images/device.jpg" width="32%" alt="The finished device in its 3D-printed box">
   <img src="docs/images/inside.jpg" width="32%" alt="Inside the box, with the light sensor in the slide-in pocket under the lid">
